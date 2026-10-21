@@ -1,6 +1,6 @@
 # Verse mechanics
 
-Five game systems from my Fortnite maps (Fortnite is an online game that lets players build and publish their own games inside it). They are written in Verse, the programming language Fortnite uses for game logic. Each one is a mechanic I built and kept improving across several projects.
+Five game systems from my Fortnite maps, written in Verse, the language Fortnite uses for game logic. Each one is a mechanic I built and kept improving across several projects.
 
 | File | Used in | Lines |
 |---|---|---|
@@ -40,4 +40,4 @@ Handles everything that happens when a player joins, rejoins, respawns or leaves
 
 ## Note
 
-These files are taken out of full map projects. They depend on devices, widgets and assets placed in each map, so they will not compile on their own. Only my own code is here, without any of the game's assets.
+These files are taken out of full map projects and were added here in October 2026. They depend on devices, widgets and assets placed in each map, so they will not compile on their own. Only my own code is here, without any of the game's assets.
