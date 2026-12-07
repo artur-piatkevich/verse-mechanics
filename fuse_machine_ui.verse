@@ -172,6 +172,7 @@ ComputeRarityOutcomes<public>(Inputs : []inventory_character)<transacts>:[]fuse_
                 S := Tier.Length
                 if (S > 0):
                     TierP := Pow(FUSE_TIER_FALLOFF, FuseFAbs((T * 1.0 + 0.5) - Level)) / TierTotal
+                    # Split the tier probability across its characters so a larger roster gets no extra weight.
                     var CharTotal : float = 0.0
                     for (I -> C : Tier):
                         set CharTotal += FuseCharRollWeight(Rar, T, I, C, S, Level)
