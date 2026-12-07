@@ -1608,6 +1608,7 @@ SpawnProcessLoop()<suspends>:void =
         if (set SpawnReadIndex[GetSession()] = ReadIdx) {}
 
         if (ReadIdx >= CompactThreshold):
+            # Read the queue again so compaction keeps entries added while processing this batch.
             LiveQueue := GetPendingSpawns()
             var Remaining : []pending_spawn_entry = array{}
             for (I := ReadIdx..LiveQueue.Length - 1):
