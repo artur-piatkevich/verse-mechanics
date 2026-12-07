@@ -227,6 +227,7 @@ spawn_manager<public> := class(creative_device):
                 RawOffline := GetSecondsSinceEpoch() - SavedStats.BasicResources.LastSaveEpoch
                 RawOffline > 0.0
             then:
+                # Cap elapsed time before applying the saved income rate and offline multiplier.
                 CappedOffline := if (RawOffline > OfflineEarningsCapSeconds) then OfflineEarningsCapSeconds else RawOffline
                 OfflineEarnings := SavedStats.BasicResources.OfflineIncomePerSecond * CappedOffline * OfflineEarningsRate
                 if (OfflineEarnings > 0.0):
