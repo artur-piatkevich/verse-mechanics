@@ -290,6 +290,7 @@ LuckyBlockCore := class(creative_device):
             set Applied = Applied + array{0}
 
         loop:
+            # A new match can start while this loop sleeps. Only the current match owns the spawners.
             if (Token <> MatchStateToken or MatchRunning = false):
                 Debug("SpawnerGateLoop stopped")
                 return
