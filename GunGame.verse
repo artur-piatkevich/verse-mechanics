@@ -105,6 +105,7 @@ OneShotCode := class(creative_device):
     OnPlayerJoined(PlayerJoining:agent):void=
 
         if(Player := player[PlayerJoining]):
+            # SpawnedEvent also fires on respawn. Keep the existing player state in that case.
             if(PlayerExists := Custom_Player_Map[Player]):
             else:
                 PlayerStatsManager.InitializePlayer(Player)
