@@ -1,6 +1,8 @@
 # Verse mechanics
 
-Five game systems from my Fortnite maps, written in Verse, the language Fortnite uses for game logic. Each one is a mechanic I built and kept improving across several projects.
+These are five examples of game logic from my Fortnite maps, all in Verse. In Infinite Pillars, what happens when two players need to respawn at the same time? In Escape Prison, how do you show players their odds before they trade five characters for one?
+
+Start with `LuckyBlockCore.verse` for the respawn queue or `fuse_machine_ui.verse` for the odds calculation.
 
 | File | Used in | Lines |
 |---|---|---|
