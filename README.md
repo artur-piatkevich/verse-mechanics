@@ -4,13 +4,13 @@ These are five examples of game logic from my Fortnite maps, all in Verse. In In
 
 Start with `LuckyBlockCore.verse` for the respawn queue or `fuse_machine_ui.verse` for the odds calculation.
 
-| File | Used in | Lines |
+| File | Used in | Where to start |
 |---|---|---|
-| [`LuckyBlockCore.verse`](LuckyBlockCore.verse) | Infinite Pillars | 778 |
-| [`character_manager_component.verse`](character_manager_component.verse) | Escape Prison for Brainrots and my other brainrot maps | 2,201 |
-| [`fuse_machine_ui.verse`](fuse_machine_ui.verse) | Escape Prison for Brainrots | 835 |
-| [`GunGame.verse`](GunGame.verse) | Winter Gun Game and 13 other gun game maps | 366 |
-| [`spawn_manager.verse`](spawn_manager.verse) | Escape Prison for Brainrots | 549 |
+| [`LuckyBlockCore.verse`](LuckyBlockCore.verse) | Infinite Pillars | [Spawner ownership between matches](LuckyBlockCore.verse#L287) |
+| [`character_manager_component.verse`](character_manager_component.verse) | Escape Prison for Brainrots and my other brainrot maps | [Keeping new spawns during queue cleanup](character_manager_component.verse#L1611) |
+| [`fuse_machine_ui.verse`](fuse_machine_ui.verse) | Escape Prison for Brainrots | [How a tier’s odds are split among characters](fuse_machine_ui.verse#L175) |
+| [`GunGame.verse`](GunGame.verse) | Winter Gun Game and 13 other gun game maps | [Player state on respawn](GunGame.verse#L105) |
+| [`spawn_manager.verse`](spawn_manager.verse) | Escape Prison for Brainrots | [Offline earnings cap](spawn_manager.verse#L230) |
 
 ## LuckyBlockCore.verse
 
